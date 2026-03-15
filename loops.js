@@ -75,9 +75,7 @@
         products[i] ["discountAmt"] =(products[i].price * products[i].discount)/100;
         products[i] ["Afterdiscount"] =products[i].price - products[i]["discountAmt"];
 
+
+
+
     }
-    console.log(products)
-
-
-
-    

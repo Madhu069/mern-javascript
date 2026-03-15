@@ -94,8 +94,6 @@ console.log(result)
 
 // recursive function
 
-function functionName() {
-    functionName()
-}
+
 
 //closer function
